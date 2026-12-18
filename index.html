@@ -9,17 +9,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#14112a);
---ink:light-dark(#1b1834,#ece9ff);
---mut:light-dark(#57536f,#b6b0d6);
---band:#2a2452;
---bandink:#f3f0ff;
---lil:light-dark(#ebe5ff,#2a2450);
---lil2:light-dark(#d8ceff,#3a3270);
---line:light-dark(#e3def5,#2f2a55);
---acc:#ff6a4d;
---acc2:light-dark(#c63c20,#ff8e76);
---card:light-dark(#faf9ff,#1b1736)}
+--bg:light-dark(#fbfaf7,#101a19);
+--ink:light-dark(#16241f,#e6efea);
+--mut:light-dark(#53615b,#a9bab2);
+--band:#1f3d38;
+--bandink:#f2f7f4;
+--lil:light-dark(#e8f0eb,#1b2c29);
+--lil2:light-dark(#cfe0d6,#294340);
+--line:light-dark(#e2e8e3,#243a36);
+--acc:#e98a62;
+--acc2:light-dark(#a9502a,#f2a684);
+--card:light-dark(#ffffff,#14221f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
@@ -29,22 +29,21 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.08;m
 header{background:var(--band);color:var(--bandink)}
 header .in,main{max-width:1240px;margin:0 auto}
 header h1{font-size:clamp(28px,3.6vw,40px)}
-header p{margin:6px 0 16px;max-width:62ch;color:#cfc8f5}
+header p{margin:6px 0 16px;max-width:62ch;color:#c9ddd3}
 .ctl{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end}
-.ctl label{display:block;font-size:14px;color:#cfc8f5;margin-bottom:6px}
-.seg{display:flex;flex-wrap:wrap;background:#1c1840;border-radius:12px;padding:4px;gap:4px}
-.seg button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border:0;border-radius:9px;background:transparent;color:#e6e1ff;cursor:pointer}
+.ctl label{display:block;font-size:14px;color:#c9ddd3;margin-bottom:6px}
+.seg{display:flex;flex-wrap:wrap;background:#16302c;border-radius:12px;padding:4px;gap:4px}
+.seg button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border:0;border-radius:9px;background:transparent;color:#e3efe9;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--acc);color:#1b0f0b}
-.seg button:focus-visible,input:focus-visible,select:focus-visible,nav button:focus-visible,.gantt button:focus-visible{outline:3px solid #ffd2c7;outline-offset:2px}
-input[type=search],select{font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:0;background:#f3f0ff;color:#1b1834;width:min(320px,100%)}
-.lvl{font-size:14px;color:#cfc8f5;margin-top:8px}
+.seg button:focus-visible,input:focus-visible,select:focus-visible,nav button:focus-visible,.gantt button:focus-visible{outline:3px solid #f6c9b4;outline-offset:2px}
+input[type=search],select{font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:0;background:#f2f7f4;color:#16241f;width:min(320px,100%)}
+.lvl{font-size:14px;color:#c9ddd3;margin-top:8px}
 main{display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(20px,3vw,48px)}
 nav{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:24px 0 24px}
 nav h3{font:600 13px Inter,sans-serif;color:var(--mut);margin:18px 0 6px}
 nav button{display:block;width:100%;text-align:left;font:15px/1.3 Inter,sans-serif;color:var(--ink);background:none;border:0;border-radius:8px;padding:9px 10px;min-height:40px;cursor:pointer}
 nav button:hover{background:var(--lil)}
 nav button[aria-current=true]{background:var(--lil2);font-weight:600}
-#pickw{display:none}
 article{padding:28px 0 64px}
 .st{color:var(--mut);margin:6px 0 0}
 article h2{font-size:clamp(32px,4.4vw,48px)}
@@ -59,10 +58,10 @@ article h2{font-size:clamp(32px,4.4vw,48px)}
 .row{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:12px;align-items:center;margin:6px 0}
 .row button{font:14px/1.25 Inter,sans-serif;color:var(--ink);background:none;border:0;text-align:left;padding:6px 0;cursor:pointer;min-height:36px}
 .row button:hover{text-decoration:underline}
-.trk{position:relative;height:22px;background:light-dark(#fff,#1b1736);border-radius:6px}
+.trk{position:relative;height:22px;background:light-dark(#fff,#14221f);border-radius:6px}
 .bar{position:absolute;top:0;bottom:0;background:var(--band);border-radius:6px}
-:root[data-theme=dark] .bar{background:#8f7fff}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bar{background:#8f7fff}}
+:root[data-theme=dark] .bar{background:#7cc2a9}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bar{background:#7cc2a9}}
 .bar.a{background:var(--acc)}
 .axis{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:12px;font-size:13px;color:var(--mut)}
 .axis span{display:flex;justify-content:space-between}
@@ -100,7 +99,7 @@ h3.sec{font-size:30px;margin:36px 0 6px}
 .why{margin:12px 0 0;max-width:72ch;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}
 .why b{color:var(--acc2)}
 .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:24px 0 6px}
-.flow>div{background:var(--band);color:#efeaff;border-radius:14px;padding:16px}
+.flow>div{background:var(--band);color:#eef6f2;border-radius:14px;padding:16px}
 .flow>div:nth-child(3){background:var(--acc);color:#1b0f0b}
 .flow b{font-size:15px}.flow p{margin:6px 0 0;font-size:15px}
 .flow .ar{font-size:14px;opacity:.85}
@@ -117,7 +116,7 @@ h3.sec{font-size:30px;margin:36px 0 6px}
 .jump button:hover{background:var(--lil2)}
 @media(min-width:901px){.jump{position:sticky;top:0}}
 html{scroll-padding-top:64px}
-mark{background:#ffd34d;color:#1b1834;border-radius:3px;padding:0 1px}
+mark{background:#ffd34d;color:#16241f;border-radius:3px;padding:0 1px}
 .tl{font:500 14px/1.3 Inter,sans-serif;display:inline-block;margin:3px 6px 3px 0;padding:6px 11px;border-radius:16px;border:1px solid var(--lil2);background:var(--bg);color:var(--ink);cursor:pointer;text-align:left}
 .tl:hover{border-color:var(--acc)}
 .kern .tl{font-size:inherit;padding:0 4px;margin:0;border:0;border-bottom:2px solid var(--acc);border-radius:0;background:none}
@@ -145,12 +144,12 @@ table.ov{width:100%;border-collapse:collapse;font-size:15px}
 .hit em{display:block;font-style:normal;font-size:13px;color:var(--mut);margin-top:2px}
 .hit:focus-visible,.sbar button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .res summary{cursor:pointer;min-height:40px;padding:8px 12px;color:var(--mut)}
-.sbar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:20px 0 0;padding:10px 14px;background:#fff3c4;color:#1b1834;border-radius:12px;font-size:15px}
+.sbar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:20px 0 0;padding:10px 14px;background:#fff3c4;color:#16241f;border-radius:12px;font-size:15px}
 .sbar span{flex:1 1 220px}
-.sbar button{font:500 14px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid #1b183433;background:#fff;color:#1b1834;cursor:pointer}
+.sbar button{font:500 14px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid #16241f33;background:#fff;color:#16241f;cursor:pointer}
 footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 footer .in{max-width:1240px;margin:0 auto}
-@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}nav{display:none}#pickw{display:block;margin-top:14px}#pick{width:100%}}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}nav{display:none}.ctl>div{width:100%}input[type=search]{width:100%}}
 @media(max-width:600px){.row,.axis{grid-template-columns:minmax(0,1fr)}.axis span:first-child{display:none}.row button{padding:2px 0;min-height:0}}
 .steps{list-style:none;padding:0;margin:18px 0 0;counter-reset:s}
 .steps>li{position:relative;padding:0 0 22px 52px;counter-increment:s}
@@ -168,24 +167,53 @@ footer .in{max-width:1240px;margin:0 auto}
 .sbs:hover{background:var(--lil)}
 .sbs:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .tip{margin-top:16px;padding:12px 16px;border-left:4px solid var(--acc);background:var(--lil);border-radius:0 10px 10px 0;max-width:72ch}
+.brand{display:flex;align-items:center;gap:8px;font:600 14px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f6c9b4;margin-bottom:10px}
+.brand svg{width:26px;height:26px;flex:none}
+.fbrand{display:flex;align-items:center;gap:8px;font:600 15px Inter,sans-serif;color:var(--ink);margin-bottom:8px}
+.fbrand svg{width:22px;height:22px}
+#menuBtn{display:none}
+nav details{margin:2px 0}
+nav summary{list-style:none;display:flex;justify-content:space-between;align-items:center;font:600 13px Inter,sans-serif;color:var(--mut);margin:12px 0 4px;padding:6px 10px;min-height:36px;border-radius:8px;cursor:pointer}
+nav summary::-webkit-details-marker{display:none}
+nav summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-4px 4px 0 8px;transition:transform .15s}
+nav details[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+nav summary:hover{background:var(--lil)}
+nav summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+nav summary small{font-weight:500;margin-left:auto;padding-left:8px}
+.navtop{display:none}
+@media(max-width:900px){
+#menuBtn{display:flex;align-items:center;gap:12px;width:100%;margin-top:14px;font:600 16px Inter,sans-serif;min-height:52px;padding:0 16px;border-radius:12px;border:0;background:#f2f7f4;color:#16241f;cursor:pointer;text-align:left}
+#menuBtn span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#menuBtn small{font:500 13px Inter,sans-serif;color:#53615b}
+#menuBtn:focus-visible{outline:3px solid #f6c9b4;outline-offset:2px}
+body.mo{overflow:hidden}
+body.mo nav{display:block;position:fixed;inset:0;align-self:auto;height:100vh;height:100dvh;z-index:20;max-height:none;background:var(--bg);padding:0 16px 40px;overflow:auto}
+.navtop{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--bg);padding:14px 0 10px;border-bottom:1px solid var(--line);z-index:1}
+.navtop b{font:600 22px Newsreader,Georgia,serif}
+.navtop button{width:auto;display:inline-block;font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--lil);color:var(--ink);cursor:pointer}
+nav button{min-height:46px;font-size:16px}
+nav summary{font-size:15px;min-height:48px;color:var(--ink);background:var(--lil);margin-top:8px}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="band hd"><div class="in">
+<div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="#e98a62"><circle cx="16" cy="8.5" r="5.5"/><circle cx="23.1" cy="13.7" r="5.5"/><circle cx="20.4" cy="22" r="5.5"/><circle cx="11.6" cy="22" r="5.5"/><circle cx="8.9" cy="13.7" r="5.5"/></g><circle cx="16" cy="16" r="4.2" fill="#f6dc8c"/></svg>Bij Blom</div>
 <h1>Therapiewijzer per sessie</h1>
 <p>Behandelvormen fase voor fase, op basis van GGZ-zorgstandaarden, richtlijnen en de oorspronkelijke protocollen. Basiskennis wordt verondersteld.</p>
 <div class="ctl">
 <div><label id="lvlL">Detailniveau</label><div class="seg" role="group" aria-labelledby="lvlL" id="seg"></div><div class="lvl" id="lvlTxt"></div></div>
 <div><label for="q">Zoeken in therapieën en interventies</label><input type="search" id="q" placeholder="bijv. stoelentechniek, exposure, rouw" autocomplete="off" enterkeyhint="search"></div>
 </div>
-<div id="pickw"><label for="pick">Therapie</label><select id="pick"></select></div>
+<button type="button" id="menuBtn" aria-controls="nav" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="menuCur"></span><small>Menu</small></button>
 </div></header>
 <main class="band" style="padding-block:0">
-<nav id="nav" aria-label="Therapieën"></nav>
+<nav id="nav" aria-label="Onderwerpen"></nav>
 <article id="art"></article>
 </main>
 <footer class="band"><div class="in">
+<div class="fbrand"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="#e98a62"><circle cx="16" cy="8.5" r="5.5"/><circle cx="23.1" cy="13.7" r="5.5"/><circle cx="20.4" cy="22" r="5.5"/><circle cx="11.6" cy="22" r="5.5"/><circle cx="8.9" cy="13.7" r="5.5"/></g><circle cx="16" cy="16" r="4.2" fill="#f6dc8c"/></svg>Bij Blom · Therapiewijzer</div>
 <p><b>Over de inhoud.</b> Samengesteld uit de GGZ-zorgstandaarden (o.a. Depressieve stoornissen, Angstklachten en angststoornissen, Psychotrauma- en stressorgerelateerde stoornissen, Persoonlijkheidsstoornissen, Eetstoornissen, Psychose, Chronische pijn), de MDR Angststoornissen, NHG-standaarden, NICE-richtlijnen en de handboeken van de ontwikkelaars. Sessieaantallen zijn indicatief en worden in de praktijk afgestemd op de cliënt. Controleer de actuele versie op ggzstandaarden.nl en volg voor protocollaire behandelingen de geaccrediteerde opleiding en supervisie.</p>
 </div></footer>
 
@@ -1693,19 +1721,22 @@ const tb=id=>TI[id]?`<button type="button" class="tl" data-id="${id}">${TI[id].n
 const q=()=>$("q").value.trim().toLowerCase();
 
 function seg(){$("seg").innerHTML=LV.map((l,i)=>`<button type="button" data-l="${i+1}" aria-pressed="${lvl===i+1}">${l}</button>`).join("");$("lvlTxt").textContent=LVT[lvl-1]}
+const OG={};
 function nav(){
  const hit=P?new Set(RES.map(g=>g.tid)):null;
  const vis=T.filter(t=>!hit||hit.has(t.id));
  const gb=!hit||hit.has(BG);const s=P?P.show:"";
  const nb=(id,n)=>`<button type="button" data-id="${id}" aria-current="${cur===id}">${n}</button>`;
  const iv=I.filter(x=>!hit||hit.has(x.id));
- let h=`<h3>Basis</h3>`+nb(OV,"Overzicht per stoornis")+(gb?nb(BG,"Leertheorie en werkingsmechanismen"):"")+nb(IL,"Interventies stap voor stap");
- h+=groups.map(g=>{const ts=vis.filter(t=>t.g===g);return ts.length?`<h3>${g}</h3>`+ts.map(t=>nb(t.id,t.n)).join(""):""}).join("");
- if(iv.length&&(hit||cur===IL||IM[cur]))h+=`<h3>Interventies</h3>`+iv.map(x=>nb(x.id,x.n)).join("");
+ const wide=innerWidth>900;
+ const grp=(g,items)=>{if(!items.length)return "";const has=items.some(([id])=>id===cur);const o=g in OG?OG[g]:(hit||has||wide);return `<details data-g2="${esc(g)}"${o?" open":""}><summary>${g}<small>${items.length}</small></summary>${items.map(([id,n])=>nb(id,n)).join("")}</details>`};
+ let h=`<div class="navtop"><b>Onderwerpen</b><button type="button" id="menuX">Sluiten</button></div>`;
+ h+=`<h3>Basis</h3>`+nb(OV,"Overzicht per stoornis")+(gb?nb(BG,"Leertheorie en werkingsmechanismen"):"")+nb(IL,"Interventies stap voor stap");
+ h+=groups.map(g=>grp(g,vis.filter(t=>t.g===g).map(t=>[t.id,t.n]))).join("");
+ h+=grp("Interventies",iv.map(x=>[x.id,x.n]));
  if(hit&&!vis.length&&!gb&&!iv.length)h+=`<p class="empty">Niets gevonden voor „${esc(s)}”.</p>`;
  $("nav").innerHTML=h;
- const op=(id,n)=>`<option value="${id}"${cur===id?" selected":""}>${n}</option>`;
- $("pick").innerHTML=`<optgroup label="Basis">${op(OV,"Overzicht per stoornis")}${gb?op(BG,"Leertheorie en werkingsmechanismen"):""}${op(IL,"Interventies stap voor stap")}</optgroup>`+(iv.length?`<optgroup label="Interventies">`+iv.map(x=>op(x.id,x.n)).join("")+"</optgroup>":"")+groups.map(g=>{const ts=vis.filter(t=>t.g===g);return ts.length?`<optgroup label="${g}">`+ts.map(t=>op(t.id,t.n)).join("")+"</optgroup>":""}).join("");
+ $("menuCur").textContent=SM?"Zoekresultaten":pname(cur);
  return {vis,gb};
 }
 function gantt(t){
@@ -1881,8 +1912,11 @@ function sbar(){if(!P||SM)return;$("art").insertAdjacentHTML("afterbegin",`<div 
 function go(id,scroll,anchor){if(!valid(id))return;cur=id;nav();art();if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);
  const a=anchor&&$(anchor);if(a)a.scrollIntoView({block:"start"});else if(scroll)$("art").scrollIntoView({block:"start"})}
 $("seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;lvl=+b.dataset.l;try{localStorage.setItem("tw-lvl",lvl)}catch(x){}seg();art()});
-$("nav").addEventListener("click",e=>{const b=e.target.closest("button");if(b){SM=false;go(b.dataset.id,window.scrollY>300)}});
-$("pick").addEventListener("change",e=>{SM=false;go(e.target.value,false)});
+$("nav").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.id==="menuX"){menu(false);return}const m=document.body.classList.contains("mo");if(m)menu(false);SM=false;go(b.dataset.id,m||window.scrollY>300)});
+function menu(o){document.body.classList.toggle("mo",o);$("menuBtn").setAttribute("aria-expanded",o);if(o){const c=$("nav").querySelector("[aria-current=true]");if(c)c.scrollIntoView({block:"center"});$("menuX").focus()}else $("menuBtn").focus()}
+$("menuBtn").addEventListener("click",()=>menu(true));
+$("nav").addEventListener("toggle",e=>{const d=e.target;if(d.dataset&&d.dataset.g2)OG[d.dataset.g2]=d.open},true);
+addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("mo"))menu(false)});
 function clearQ(){$("q").value="";P=null;RES=[];SM=false;note="";nav();art()}
 function openHit(r){const [tid,anc,nd]=r.split("|");SM=false;note="";if(+nd>lvl){lvl=+nd;seg();note="detailniveau verhoogd naar "+LV[lvl-1].toLowerCase()}go(tid,true,anc||null)}
 let qt,sc0=false;$("q").addEventListener("input",()=>{clearTimeout(qt);qt=setTimeout(()=>{const v=$("q").value;if(!v.trim()){sc0=false;return clearQ()}[P,RES]=find(v);SM=true;nav();art();if(!sc0&&innerWidth<900){sc0=true;$("q").scrollIntoView({block:"start"})}},200)});
