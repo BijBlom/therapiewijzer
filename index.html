@@ -1888,7 +1888,7 @@ function find(v){
  return [P,R];
 }
 function snip(u,P){const rs=ranges(u.n,u.c,u.m,P,P.words.length>1&&!P.any&&u.c.includes(P.qc));const a=rs.length?rs[0][0]:0;let f=Math.max(0,a-70),t=Math.min(u.t.length,a+150);if(f>0)f=u.t.indexOf(" ",f)+1||f;return (f>0?"… ":"")+hl(u.t,rs,f,t)+(t<u.t.length?" …":"")}
-const pname=id=>id===BG?"Leertheorie en werkingsmechanismen":id===OV?"Overzicht per stoornis":IM[id]?"Interventie: "+IM[id].n:TI[id].n;
+const pname=id=>id===BG?"Leertheorie en werkingsmechanismen":id===OV?"Overzicht per stoornis":id===IL?"Interventies stap voor stap":IM[id]?"Interventie: "+IM[id].n:TI[id].n;
 let SM=false,P=null,RES=[],note="";
 function results(){
  if(!P){$("art").innerHTML="";return}
