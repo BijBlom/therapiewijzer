@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#ffffff,#1c1815);
 --ink:light-dark(#2f2924,#efe9e4);
 --mut:light-dark(#6b6158,#b8ada3);
@@ -20,7 +20,7 @@
 --acc:#b98a70;
 --acc2:light-dark(#8a5a40,#dcab90);
 --card:light-dark(#ffffff,#221d19);--hd:light-dark(#f4f1ee,#231e1a);--fld:light-dark(#ffffff,#1c1815)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root,:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
@@ -64,8 +64,6 @@ article h2{font-size:clamp(32px,4.4vw,48px)}
 .row button:hover{text-decoration:underline}
 .trk{position:relative;height:22px;background:light-dark(#fff,#221d19);border-radius:6px}
 .bar{position:absolute;top:0;bottom:0;background:var(--band);border-radius:6px}
-:root[data-theme=dark] .bar{background:#d9a88d}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bar{background:#d9a88d}}
 .bar.a{background:var(--acc)}
 .axis{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:12px;font-size:13px;color:var(--mut)}
 .axis span{display:flex;justify-content:space-between}
